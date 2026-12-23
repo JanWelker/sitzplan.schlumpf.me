@@ -1,2 +1,2 @@
-pymupdf==2.2
+pymupdf==2.3
 requests==2.34.2
