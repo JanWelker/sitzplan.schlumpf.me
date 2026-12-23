@@ -152,10 +152,10 @@
 						{#each result.nr as h (h.seatNumber)}
 							<li>
 								<strong>{h.firstName} {h.lastName}</strong>
-								<span
-									>{translate(messages, 'seatTooltip.canton')}: {h.cantonAbbreviation ?? '–'} ·
-									{partyAbbreviation(h.parlGroupNumber)}</span
-								>
+								<span>
+									{translate(messages, 'seatTooltip.canton')}: {h.cantonAbbreviation ?? '–'} ·
+									{partyAbbreviation(h.parlGroupNumber)}
+								</span>
 								<span>{rolesLabel(h.roles)}</span>
 							</li>
 						{/each}
@@ -181,10 +181,10 @@
 						{#each result.sr as h (h.seatNumber)}
 							<li>
 								<strong>{h.firstName} {h.lastName}</strong>
-								<span
-									>{translate(messages, 'seatTooltip.canton')}: {h.cantonAbbreviation ?? '–'} ·
-									{partyAbbreviation(h.parlGroupNumber)}</span
-								>
+								<span>
+									{translate(messages, 'seatTooltip.canton')}: {h.cantonAbbreviation ?? '–'} ·
+									{partyAbbreviation(h.parlGroupNumber)}
+								</span>
 								<span>{rolesLabel(h.roles)}</span>
 							</li>
 						{/each}
@@ -201,9 +201,9 @@
 				{#each result.unseated as entry (entry.key)}
 					<li>
 						<strong>{entry.displayName}</strong>
-						<span class="reason"
-							>({translate(messages, `unseated.${unseatedReasonKey(entry.reason)}`)})</span
-						>
+						<span class="reason">
+							({translate(messages, `unseated.${unseatedReasonKey(entry.reason)}`)})
+						</span>
 						<span class="roles">
 							{entry.roles.map((r) => translate(messages, `roles.${r.kind}`)).join(', ')}
 						</span>
